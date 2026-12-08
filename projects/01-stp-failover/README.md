@@ -35,4 +35,10 @@ I confirmed S1 was the root bridge with `show spanning-tree vlan 10`. On S2, I s
 
 S1 remained the root bridge throughout. The ping samples measure reachability after convergence on each path.
 
+## Activity completion and route troubleshooting
+
+The WEST router had a duplicate static route to the SOUTH VLAN 20 subnet (`10.1.20.0/24`) using the EAST next hop. I replaced that entry with the route to the EAST LAN (`10.1.200.0/24`) via `10.0.0.4`. The routing table confirmed the EAST route and showed that SOUTH VLAN 20 still used `10.0.0.3`. Packet Tracer then reported that the activity was complete.
+
+![Packet Tracer assessment displaying You completed the activity](activity-3.6.1-completion.png)
+
 Based on Cisco Packet Tracer Skills Integration Challenge, Activity 3.6.1.
