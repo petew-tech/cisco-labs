@@ -8,5 +8,5 @@ My Cisco Packet Tracer portfolio showcases network design, configuration, and tr
 
 | Project | What it demonstrates |
 | --- | --- |
-| [Project 01 — Multi-site routing, switching, and STP failover](projects/01-stp-failover/) | VLAN segmentation, redundant Layer 2 links, and verified VLAN 10 failover and recovery |
-| [Project 02 — Branch routing and VLSM subnet design](projects/02-branch-routing-vlsm/) | Address planning, inter-VLAN routing, OSPF, static routes, and PPP with CHAP |
+| [Project 01 — Multi-site routing, switching, and STP failover](projects/01-stp-failover/README.md) | VLAN segmentation, redundant Layer 2 links, and verified VLAN 10 failover and recovery |
+| [Project 02 — Branch routing and VLSM subnet design](projects/02-branch-routing-vlsm/README.md) | Address planning, inter-VLAN routing, OSPF, static routes, and PPP with CHAP |
