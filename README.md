@@ -4,7 +4,7 @@
 
 ## Multi-site routing, switching, and STP failover
 
-I originally completed this Cisco Packet Tracer activity in college and revisited it to verify VLAN 10 uplink failover and recovery. The simulated network connects HQ, WEST, SOUTH, and EAST over Frame Relay. HQ connects to a simulated ISP over PPP with CHAP. At SOUTH, three switches provide redundant Layer 2 paths, and a router-on-a-stick provides VLAN gateways.
+This Cisco Packet Tracer project showcases my work with multi-site routing, VLAN segmentation, and Spanning Tree failover. The simulated network connects HQ, WEST, SOUTH, and EAST over Frame Relay. HQ connects to a simulated ISP over PPP with CHAP. At SOUTH, three switches provide redundant Layer 2 paths, and a router-on-a-stick provides VLAN gateways.
 
 ### Packet Tracer topology
 
