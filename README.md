@@ -1,6 +1,6 @@
 # Cisco Labs
 
-![Cisco Labs banner showing a redundant switching topology](packet-tracer-banner.png)
+![Cisco Labs banner showing a router connected by Ethernet to a firewall, then to a switch](cisco-labs-connected-banner.png)
 
 My Cisco Packet Tracer portfolio showcases network design, configuration, and troubleshooting across routing and switching projects.
 
