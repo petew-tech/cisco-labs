@@ -1,6 +1,12 @@
 # Project 02 — Branch routing and VLSM subnet design
 
+[Download the Packet Tracer activity](branch-routing-activity.pka) and open it in Cisco Packet Tracer.
+
 This lab showcases my work with VLSM, inter-VLAN routing, and OSPF. The BRANCH router connects the customer and employee networks through a Cisco 2960 switch. The WAN path runs from BRANCH through CENTRAL to the simulated ISP and web server.
+
+## Packet Tracer topology
+
+![Branch network topology showing BRANCH, CENTRAL, ISP, and the simulated web server](branch-routing-topology.png)
 
 ## Branch addressing plan
 
