@@ -49,4 +49,8 @@ The percentages below are expected assessment checkpoints. Use **Check Results �
 | PC2 ↔ PC3 | Ping succeeds both ways |
 | S1, S2, and S3 → R1 (172.17.99.1) | Ping succeeds from each switch |
 
-Observed assessment and ping results are pending verification in Packet Tracer.
+## Assessment completion
+
+Packet Tracer reported that Activity 6.5.1 was complete. The screenshot shows the Assessment Items tab and the completion message. Individual ping results are still pending documentation.
+
+![Packet Tracer Assessment Items showing the activity completion message](activity-6.5.1-completion.png)
