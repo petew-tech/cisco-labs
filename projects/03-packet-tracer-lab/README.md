@@ -1,6 +1,6 @@
 # Project 03 — Packet Tracer Lab
 
-This Cisco Packet Tracer project is based on the simulation saved as `GitHub Lab.pkt`.
+[Download the Packet Tracer simulation](github-lab.pkt) and open it in Cisco Packet Tracer.
 
 ## Documentation status
 
