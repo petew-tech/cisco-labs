@@ -1,5 +1,7 @@
 # Cisco Packet Tracer Labs
 
+![Cisco Packet Tracer Labs banner showing multi-site routing and VLAN 10 STP failover](packet-tracer-banner.png)
+
 ## Multi-site routing, switching, and STP failover
 
 I originally completed this Cisco Packet Tracer activity in college and revisited it to verify VLAN 10 uplink failover and recovery. The simulated network connects HQ, WEST, SOUTH, and EAST over Frame Relay. HQ connects to a simulated ISP over PPP with CHAP. At SOUTH, three switches provide redundant Layer 2 paths, and a router-on-a-stick provides VLAN gateways.
