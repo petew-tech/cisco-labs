@@ -2,13 +2,26 @@
 
 [Download the Packet Tracer activity](stp-failover-activity.pka) and open it in Cisco Packet Tracer.
 
-[Read the Cisco Activity 3.6.1 guide](activity-3.6.1-guide.md).
-
 This Cisco Packet Tracer project showcases my work with multi-site routing, VLAN segmentation, and Spanning Tree failover. The simulated network connects HQ, WEST, SOUTH, and EAST over Frame Relay. HQ connects to a simulated ISP over PPP with CHAP. At SOUTH, three switches provide redundant Layer 2 paths, and a router-on-a-stick provides VLAN gateways.
 
 ## Packet Tracer topology
 
 ![Packet Tracer topology showing HQ, WEST, SOUTH, EAST, and the redundant SOUTH switching links](../../packet-tracer-topology.png)
+
+## Lab instructions
+
+[Open the full Cisco Activity 3.6.1 instructions](activity-3.6.1-guide.md) for the addressing table, Frame Relay DLCI mappings, and all ten tasks.
+
+1. Configure PPP with CHAP between HQ and the ISP and verify link connectivity.
+2. Build the full-mesh Frame Relay WAN between HQ, WEST, SOUTH, and EAST and verify router-to-router reachability.
+3. Configure static and default routes and test reachability to the simulated web server.
+4. Configure router-on-a-stick on SOUTH for VLANs 10, 20, 30, and 99.
+5. Configure VTP and switch trunks with VLAN 99 as the native VLAN.
+6. Create the VLANs on S1 and verify they propagate to S2 and S3.
+7. Configure and verify VLAN 99 switch management access.
+8. Set S1 as the spanning-tree root and verify the root bridge role.
+9. Assign the PC-facing access ports on S2 to their VLANs.
+10. Verify end-to-end connectivity to the remote LANs and simulated web server.
 
 ## VLAN 10 failover test
 
