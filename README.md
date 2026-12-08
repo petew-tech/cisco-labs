@@ -6,6 +6,10 @@
 
 I originally completed this Cisco Packet Tracer activity in college and revisited it to verify VLAN 10 uplink failover and recovery. The simulated network connects HQ, WEST, SOUTH, and EAST over Frame Relay. HQ connects to a simulated ISP over PPP with CHAP. At SOUTH, three switches provide redundant Layer 2 paths, and a router-on-a-stick provides VLAN gateways.
 
+### Packet Tracer topology
+
+![Packet Tracer topology showing HQ, WEST, SOUTH, EAST, and the redundant SOUTH switching links](packet-tracer-topology.png)
+
 ### VLAN 10 failover test
 
 I confirmed S1 was the root bridge with `show spanning-tree vlan 10`. On S2, I shut down its forwarding uplink, Fa0/3, and then observed Fa0/4 become the forwarding root port. I checked gateway connectivity from PC1 after convergence and repeated the checks after restoring Fa0/3.
