@@ -32,3 +32,10 @@ Use the final topology above for interface and cable assignments. The percentage
 7. **Configure OSPF (86%).** Use process ID 1. On CENTRAL, enable OSPF only on the network shared with BRANCH, originate the default route, and keep OSPF off the ISP-facing link. On BRANCH, advertise its active routed networks and make the VLAN interfaces passive. Verify BRANCH can ping 209.165.201.2.
 8. **Configure S1 VLANs and trunking (100% expected).** Create the case-sensitive VLAN names Customers(Default) for VLAN 15, Employee for VLAN 25, and Management&Native for VLAN 99. Use the topology's Ports listing to assign endpoint access ports. Configure Fa0/1 as an 802.1Q trunk with VLAN 99 native and verify S1's VLAN 99 management interface is up.
 9. **Verify end-to-end connectivity.** Verify Customer PC, Register PC, and Laser Printer can ping one another. Then verify each can ping the simulated web server at 209.165.201.2.
+
+
+## Assessment evidence
+
+Packet Tracer marked BRANCH’s OSPF process 1 passive interfaces for VLANs 1, 15, 25, and 99 as correct. It also marked the subinterface VLAN IDs, IP addresses, subnet masks, and native VLAN 99 setting as correct.
+
+![Packet Tracer Assessment Items showing BRANCH OSPF passive interfaces and VLAN subinterfaces marked correct](activity-2.6.1-assessment.png)
