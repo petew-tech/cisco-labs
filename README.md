@@ -1,6 +1,6 @@
 # Cisco Labs
 
-![Cisco Labs banner showing a router connected by Ethernet to a firewall, then to a switch](cisco-labs-connected-banner.png)
+![Cisco Labs conceptual network path from WAN through an edge router, firewall, and access switch to the LAN](cisco-labs-network-banner.png)
 
 My Cisco Packet Tracer portfolio showcases network design, configuration, and troubleshooting across routing and switching projects.
 
